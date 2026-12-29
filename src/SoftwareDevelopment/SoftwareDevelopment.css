@@ -1,0 +1,378 @@
+
+.software-page {
+  color: #172033;
+  font-family: Arial, sans-serif;
+}
+
+/* HERO */
+
+.software-hero {
+  padding: 80px 8%;
+  min-height: 420px;
+  background: linear-gradient(135deg, #edf4ff, #ffffff);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.software-hero-content {
+  max-width: 600px;
+}
+
+.software-hero-content > span,
+.software-heading > span {
+  color: #087bfa;
+  font-weight: bold;
+  letter-spacing: 2px;
+  font-size: 13px;
+}
+
+.software-hero h1 {
+  font-size: 48px;
+  line-height: 1.2;
+  color: #10213c;
+}
+
+.software-hero h1 b {
+  color: #087bfa;
+}
+
+.software-hero-content p {
+  color: #657187;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.software-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.software-primary-btn,
+.software-outline-btn {
+  text-decoration: none;
+  padding: 14px 22px;
+  border-radius: 7px;
+  font-weight: bold;
+}
+
+.software-primary-btn {
+  background: #087bfa;
+  color: white;
+}
+
+.software-outline-btn {
+  border: 2px solid #087bfa;
+  color: #087bfa;
+}
+
+/* HERO CARD */
+
+.software-hero-card {
+  background: white;
+  width: 330px;
+  padding: 35px 25px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0, 60, 130, 0.12);
+}
+
+.software-hero-card > div:first-child {
+  font-size: 90px;
+}
+
+.software-hero-card h2 {
+  font-size: 22px;
+}
+
+.software-hero-card p {
+  color: #758197;
+}
+
+.software-card-bottom {
+  background: #edf5ff;
+  color: #087bfa;
+  padding: 13px;
+  border-radius: 8px;
+  margin-top: 25px;
+  font-size: 13px;
+}
+
+/* ABOUT */
+
+.software-about {
+  max-width: 900px;
+  padding: 75px 25px;
+  margin: auto;
+  text-align: center;
+}
+
+.software-about h2,
+.software-heading h2 {
+  font-size: 32px;
+  color: #10213c;
+}
+
+.software-about p {
+  color: #667085;
+  line-height: 1.9;
+}
+
+/* HEADING */
+
+.software-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.software-heading p {
+  color: #697586;
+}
+
+/* FEATURES */
+
+.software-features,
+.software-process,
+.software-pricing {
+  padding: 75px 7%;
+}
+
+.software-features,
+.software-pricing {
+  background: #f7faff;
+}
+
+.software-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.software-feature {
+  padding: 30px;
+  background: white;
+  border: 1px solid #e3e9f2;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.software-feature:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0, 80, 160, 0.1);
+}
+
+.software-icon {
+  font-size: 40px;
+}
+
+.software-feature p {
+  color: #687386;
+  line-height: 1.7;
+}
+
+/* TYPES */
+
+.software-types {
+  padding: 75px 8%;
+}
+
+.software-type-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.software-type-grid div {
+  padding: 25px;
+  background: #f2f7ff;
+  border-radius: 10px;
+  font-weight: bold;
+  color: #23446c;
+}
+
+/* PROCESS */
+
+.software-process-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.software-process-card {
+  border: 1px solid #e2e8f0;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+.software-process-card span {
+  display: inline-block;
+  padding: 12px 16px;
+  color: #087bfa;
+  background: #eaf3ff;
+  border-radius: 7px;
+  font-weight: bold;
+}
+
+.software-process-card h3 {
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+/* PRICING */
+
+.software-price-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.software-price-card {
+  position: relative;
+  background: white;
+  padding: 30px 25px;
+  border: 1px solid #e2e8f0;
+  border-radius: 13px;
+}
+
+.software-price-card h3 {
+  font-size: 22px;
+}
+
+.software-price-card > p {
+  color: #758197;
+}
+
+.software-price-card h2 {
+  color: #087bfa;
+  font-size: 36px;
+  margin-bottom: 5px;
+}
+
+.software-price-card small {
+  color: #758197;
+}
+
+.software-price-card ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 25px;
+}
+
+.software-price-card li {
+  padding: 11px 0;
+  border-bottom: 1px solid #edf0f5;
+  font-size: 14px;
+}
+
+.software-price-card li::first-letter {
+  color: #16a36a;
+}
+
+.software-popular {
+  border: 2px solid #087bfa;
+}
+
+.software-popular-label {
+  display: block;
+  background: #087bfa;
+  color: white;
+  text-align: center;
+  padding: 9px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.software-plan-btn {
+  display: block;
+  background: #087bfa;
+  color: white;
+  padding: 14px;
+  border-radius: 7px;
+  text-align: center;
+  text-decoration: none;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+.software-note {
+  text-align: center;
+  font-size: 13px;
+  color: #697586;
+  line-height: 1.7;
+  margin-top: 30px;
+}
+
+/* CTA */
+
+.software-cta {
+  text-align: center;
+  background: linear-gradient(120deg, #0759bd, #087bfa);
+  color: white;
+  padding: 75px 20px;
+}
+
+.software-cta h2 {
+  font-size: 32px;
+}
+
+.software-cta p {
+  line-height: 1.8;
+}
+
+.software-cta a {
+  display: inline-block;
+  background: white;
+  color: #087bfa;
+  padding: 15px 25px;
+  text-decoration: none;
+  border-radius: 7px;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .software-hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .software-grid,
+  .software-price-grid,
+  .software-process-grid,
+  .software-type-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .software-buttons {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .software-hero h1 {
+    font-size: 34px;
+  }
+
+  .software-grid,
+  .software-price-grid,
+  .software-process-grid,
+  .software-type-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .software-hero-card {
+    width: auto;
+    max-width: 330px;
+  }
+
+  .software-heading h2,
+  .software-about h2 {
+    font-size: 26px;
+  }
+}

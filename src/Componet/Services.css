@@ -1,0 +1,177 @@
+
+.services {
+  padding: 90px 8%;
+  background: white;
+  overflow: hidden;
+}
+
+/* Heading Animation */
+.services-heading {
+  text-align: center;
+  margin-bottom: 50px;
+  animation: fadeDown 1s ease forwards;
+}
+
+.services-heading h4 {
+  color: #087cff;
+  letter-spacing: 3px;
+}
+
+.services-heading h1 {
+  font-size: 42px;
+  color: #071a36;
+  margin: 15px 0;
+}
+
+.services-heading p {
+  color: #666;
+}
+
+/* Cards Grid */
+.services-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+/* Card Animation */
+.service-card {
+  padding: 30px 22px;
+  border: 1px solid #e5eaf1;
+  border-radius: 12px;
+  background: white;
+  opacity: 0;
+  animation: fadeUp 0.8s ease forwards;
+  transition: transform 0.4s ease,
+              box-shadow 0.4s ease,
+              border-color 0.4s ease;
+}
+
+/* One by One Animation */
+.service-card:nth-child(1) {
+  animation-delay: 0.2s;
+}
+
+.service-card:nth-child(2) {
+  animation-delay: 0.4s;
+}
+
+.service-card:nth-child(3) {
+  animation-delay: 0.6s;
+}
+
+.service-card:nth-child(4) {
+  animation-delay: 0.8s;
+}
+
+/* Hover Effect */
+.service-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 15px 35px #087cff20;
+  border-color: #087cff;
+}
+
+/* Icon Animation */
+.service-icon {
+  font-size: 40px;
+  margin-bottom: 20px;
+  display: inline-block;
+  transition: transform 0.4s ease;
+}
+
+.service-card:hover .service-icon {
+  transform: scale(1.25) rotate(8deg);
+}
+
+.service-card h2 {
+  font-size: 21px;
+  color: #071a36;
+  margin-bottom: 15px;
+}
+
+.service-card p {
+  color: #666;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+/* Link Animation */
+.service-card a {
+  text-decoration: none;
+  color: #087cff;
+  font-weight: bold;
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.service-card a:hover {
+  transform: translateX(7px);
+}
+
+/* Keyframes */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .services-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .services {
+    padding: 60px 5%;
+  }
+
+  .services-container {
+    grid-template-columns: 1fr;
+  }
+
+  .services-heading h1 {
+    font-size: 32px;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .service-card,
+  .services-heading {
+    animation: none;
+    opacity: 1;
+  }
+
+  .service-card,
+  .service-icon,
+  .service-card a {
+    transition: none;
+  }
+}
+
+.learn-btn{
+  height: 30px;
+  width: 100px;
+  border-radius: 5px;
+  background-color: #087cff;
+}

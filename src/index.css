@@ -1,0 +1,40 @@
+body{
+  margin: 0;
+  padding: 0;
+}
+*{
+  margin: 0;
+}
+
+
+
+
+.Group{
+  height: 100px;
+  background-color: antiquewhite;
+  color: blue;
+  
+}
+
+.Group span{
+  color: rgb(0, 101, 137);
+}
+
+.inputid{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.Group input{
+  height: 40px;
+  width: 40%;
+  border-radius: 10px; 
+}
+
+.imgcompany img{
+  height: 80px;
+
+
+}

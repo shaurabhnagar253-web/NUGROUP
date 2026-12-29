@@ -1,0 +1,50 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.Group {
+  height: 85px;
+  width: 100%;
+  background-color: #071a36;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 50px;
+}
+
+.imgcompany {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: white;
+}
+
+.imgcompany img {
+  height: 65px;
+  width: 65px;
+  object-fit: contain;
+}
+
+.navlinks {
+  display: flex;
+  gap: 35px;
+}
+
+.navlinks a {
+  text-decoration: none;
+  color: white;
+  font-size: 17px;
+}
+
+.loginbtn {
+  padding: 10px 25px;
+  background: hsl(212, 100%, 52%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+}

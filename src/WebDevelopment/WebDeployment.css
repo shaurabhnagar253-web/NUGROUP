@@ -1,0 +1,410 @@
+
+.deployment-page {
+  width: 100%;
+  color: #172033;
+  font-family: Arial, sans-serif;
+}
+
+/* HERO */
+
+.deploy-hero {
+  min-height: 480px;
+  padding: 75px 8%;
+  background: linear-gradient(135deg, #eef5ff, #ffffff);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 45px;
+}
+
+.deploy-hero-content {
+  max-width: 590px;
+}
+
+.deploy-tag,
+.deploy-section-heading span {
+  color: #087bfa;
+  font-weight: bold;
+  letter-spacing: 2px;
+  font-size: 13px;
+}
+
+.deploy-hero h1 {
+  font-size: 48px;
+  line-height: 1.2;
+  margin: 20px 0;
+  color: #10213c;
+}
+
+.deploy-hero h1 span {
+  color: #087bfa;
+}
+
+.deploy-hero-content p {
+  color: #657187;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.deploy-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.deploy-btn-primary,
+.deploy-btn-outline,
+.deploy-plan-btn,
+.deploy-cta-btn {
+  padding: 14px 23px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+}
+
+.deploy-btn-primary {
+  background: #087bfa;
+  color: white;
+}
+
+.deploy-btn-outline {
+  border: 2px solid #087bfa;
+  color: #087bfa;
+}
+
+.deploy-hero-image {
+  background: white;
+  border-radius: 20px;
+  padding: 45px 30px;
+  text-align: center;
+  width: 340px;
+  box-shadow: 0 15px 45px rgba(0, 60, 130, 0.1);
+}
+
+.deploy-image-icon {
+  font-size: 100px;
+}
+
+.deploy-hero-image h2 {
+  font-size: 23px;
+}
+
+.deploy-hero-image p {
+  color: #68778c;
+}
+
+.deploy-status {
+  margin-top: 25px;
+  background: #eaf9f0;
+  color: #16834b;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.deploy-status span {
+  display: inline-block;
+  height: 9px;
+  width: 9px;
+  background: #20b66b;
+  border-radius: 50%;
+  margin-right: 7px;
+}
+
+/* INTRO */
+
+.deploy-intro {
+  max-width: 900px;
+  text-align: center;
+  padding: 75px 25px;
+  margin: auto;
+}
+
+.deploy-intro h2,
+.deploy-section-heading h2 {
+  font-size: 32px;
+  color: #10213c;
+}
+
+.deploy-intro p {
+  color: #667085;
+  line-height: 1.9;
+  font-size: 16px;
+}
+
+/* SECTION HEADING */
+
+.deploy-section-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.deploy-section-heading p {
+  color: #697586;
+}
+
+/* FEATURES */
+
+.deploy-features,
+.deploy-process,
+.deploy-pricing {
+  padding: 75px 7%;
+}
+
+.deploy-features {
+  background: #f7faff;
+}
+
+.deploy-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.deploy-feature-card {
+  background: white;
+  border: 1px solid #e5eaf2;
+  padding: 30px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.deploy-feature-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0, 80, 160, 0.1);
+}
+
+.deploy-feature-icon {
+  font-size: 38px;
+}
+
+.deploy-feature-card h3 {
+  font-size: 20px;
+}
+
+.deploy-feature-card p {
+  color: #687386;
+  line-height: 1.7;
+}
+
+/* PROCESS */
+
+.deploy-process-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.deploy-process-card {
+  border: 1px solid #e2e8f0;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+.deploy-step-number {
+  background: #eaf3ff;
+  color: #087bfa;
+  font-weight: bold;
+  display: inline-block;
+  padding: 12px 16px;
+  border-radius: 8px;
+}
+
+.deploy-process-card h3 {
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+/* PRICING */
+
+.deploy-pricing {
+  background: #f7faff;
+}
+
+.deploy-price-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  align-items: stretch;
+}
+
+.deploy-price-card {
+  background: white;
+  padding: 30px 25px;
+  border: 1px solid #e1e7f0;
+  border-radius: 13px;
+  position: relative;
+}
+
+.deploy-price-card h3 {
+  font-size: 22px;
+}
+
+.deploy-price-card > p {
+  color: #748094;
+  min-height: 40px;
+}
+
+.popular-plan {
+  border: 2px solid #087bfa;
+}
+
+.popular-label {
+  background: #087bfa;
+  color: white;
+  text-align: center;
+  padding: 9px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.deploy-price {
+  font-size: 36px;
+  color: #087bfa;
+  font-weight: bold;
+  margin: 25px 0;
+}
+
+.deploy-price small {
+  font-size: 12px;
+  color: #778399;
+  font-weight: normal;
+}
+
+.deploy-price-card ul {
+  padding: 0;
+  list-style: none;
+}
+
+.deploy-price-card li {
+  padding: 10px 0;
+  border-bottom: 1px solid #edf0f5;
+  font-size: 14px;
+}
+
+.deploy-price-card li span {
+  color: #16a36a;
+  font-weight: bold;
+  margin-right: 7px;
+}
+
+.deploy-plan-btn {
+  background: #087bfa;
+  color: white;
+  text-align: center;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 20px;
+}
+
+.deploy-price-note {
+  text-align: center;
+  color: #697586;
+  font-size: 13px;
+  margin-top: 30px;
+  line-height: 1.7;
+}
+
+/* WHY CHOOSE US */
+
+.deploy-why {
+  padding: 75px 8%;
+  text-align: center;
+}
+
+.deploy-why h2 {
+  font-size: 30px;
+}
+
+.deploy-why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.deploy-why-grid div {
+  background: #f2f7ff;
+  padding: 20px;
+  border-radius: 8px;
+  color: #23446c;
+  font-weight: bold;
+}
+
+/* CTA */
+
+.deploy-cta {
+  background: linear-gradient(120deg, #0759bd, #087bfa);
+  color: white;
+  padding: 75px 20px;
+  text-align: center;
+}
+
+.deploy-cta h2 {
+  font-size: 32px;
+}
+
+.deploy-cta p {
+  line-height: 1.8;
+}
+
+.deploy-cta-btn {
+  background: white;
+  color: #087bfa;
+  margin-top: 20px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .deploy-hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .deploy-hero-image {
+    width: auto;
+    max-width: 340px;
+  }
+
+  .deploy-buttons {
+    justify-content: center;
+  }
+
+  .deploy-feature-grid,
+  .deploy-price-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .deploy-process-grid,
+  .deploy-why-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .deploy-hero h1 {
+    font-size: 34px;
+  }
+
+  .deploy-feature-grid,
+  .deploy-price-grid,
+  .deploy-process-grid,
+  .deploy-why-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .deploy-features,
+  .deploy-process,
+  .deploy-pricing {
+    padding: 50px 20px;
+  }
+
+  .deploy-intro h2,
+  .deploy-section-heading h2 {
+    font-size: 26px;
+  }
+}

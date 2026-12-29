@@ -1,0 +1,62 @@
+
+.home {
+  min-height: 550px;
+  background: linear-gradient(120deg, #071a36, #103d70);
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 60px;
+  color: white;
+}
+
+.home-content {
+  max-width: 600px;
+}
+
+.home-content h4 {
+  color: #39a5ff;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.home-content h1 {
+  font-size: 55px;
+  line-height: 1.2;
+  margin-bottom: 25px;
+}
+
+.home-content h1 span {
+  color: #39a5ff;
+}
+
+.home-content p {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #d1dbea;
+}
+
+.home-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.home-buttons button {
+  padding: 14px 25px;
+  background: #087cff;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.home-buttons .contact-btn {
+  background: transparent;
+  border: 1px solid white;
+}
+
+.home-image img {
+  width: 280px;
+  height: 280px;
+  object-fit: contain;
+}
