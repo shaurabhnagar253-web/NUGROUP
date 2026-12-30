@@ -1,14 +1,50 @@
-.Headtext{
-    min-height: 550px;
-  background: linear-gradient(120deg, #071a36, #103d70);
-  /* display: flex;
-  align-items: center;
-  justify-content: space-around; */
-  padding: 60px;
-  font-size: 30px;
-  color: white;
-}
 
-.solution{
-    color: #0b61c4;
+@media (max-width: 768px) {
+  .home {
+    width: 100%;
+    min-height: auto;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 45px 7%;
+    gap: 30px;
+  }
+
+  .home-content {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .home-content h4 {
+    font-size: 18px;
+    letter-spacing: 2px;
+  }
+
+  .home-content h1 {
+    font-size: clamp(36px, 9vw, 48px);
+    line-height: 1.2;
+  }
+
+  .home-content p {
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  .home-buttons {
+    flex-wrap: wrap;
+  }
+
+  .home-buttons button {
+    padding: 12px 18px;
+  }
+
+  .home-image {
+    width: 100%;
+    text-align: center;
+  }
+
+  .home-image img {
+    width: 180px;
+    height: 180px;
+  }
 }

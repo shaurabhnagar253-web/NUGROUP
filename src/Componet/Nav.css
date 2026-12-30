@@ -1,50 +1,94 @@
 
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
 .Group {
-  height: 85px;
+  min-height: 85px;
   width: 100%;
   background-color: #071a36;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0 50px;
+  padding: 10px 40px;
+  gap: 15px;
 }
 
 .imgcompany {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
   color: white;
+  flex-shrink: 0;
 }
 
 .imgcompany img {
-  height: 65px;
-  width: 65px;
+  width: 60px;
+  height: 60px;
   object-fit: contain;
+}
+
+.imgcompany h2 {
+  font-size: 24px;
 }
 
 .navlinks {
   display: flex;
-  gap: 35px;
+  align-items: center;
+  gap: 25px;
 }
 
 .navlinks a {
   text-decoration: none;
   color: white;
-  font-size: 17px;
+  font-size: 16px;
+  white-space: nowrap;
 }
 
 .loginbtn {
-  padding: 10px 25px;
-  background: hsl(212, 100%, 52%);
+  padding: 10px 22px;
+  background: #087cff;
   color: white;
-  border: none;
   border-radius: 8px;
-  cursor: pointer;
   text-decoration: none;
+  white-space: nowrap;
+}
+
+/* Mobile Navbar */
+@media (max-width: 768px) {
+  .Group {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 15px 10px;
+    gap: 15px;
+  }
+
+  .imgcompany {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .imgcompany img {
+    width: 50px;
+    height: 50px;
+  }
+
+  .imgcompany h2 {
+    font-size: 21px;
+  }
+
+  .navlinks {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px 18px;
+  }
+
+  .navlinks a {
+    font-size: 14px;
+  }
+
+  .loginbtn {
+    font-size: 14px;
+    padding: 8px 25px;
+  }
 }
