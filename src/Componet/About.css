@@ -1,4 +1,69 @@
 
+.about {
+  padding: 90px 8%;
+  background: #f4f8ff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+.about-content {
+  max-width: 600px;
+}
+
+.about-content h4 {
+  color: #087cff;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.about-content h1 {
+  font-size: 40px;
+  color: #071a36;
+  margin-bottom: 20px;
+}
+
+.about-content p {
+  color: #555;
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+.about-content button {
+  margin-top: 25px;
+  padding: 13px 30px;
+  background: #087cff;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.about-stats {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.about-stats div {
+  background: white;
+  padding: 30px 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 5px 20px #00000010;
+}
+
+.about-stats h2 {
+  color: #087cff;
+  font-size: 30px;
+}
+
+.about-stats p {
+  color: #555;
+  margin-top: 10px;
+}
+
 @media (max-width: 768px) {
   .about {
     width: 100%;
