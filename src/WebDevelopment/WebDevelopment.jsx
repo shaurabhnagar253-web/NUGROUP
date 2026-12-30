@@ -225,8 +225,7 @@ export default function WebDeployment() {
 
               <div className="deploy-price">
                 {plan.price}
-                <small> / starting price</small>
-              </div>
+                <small> / starting price </small> </div>
 
               <ul>
                 {plan.features.map((feature, i) => (
@@ -236,9 +235,7 @@ export default function WebDeployment() {
                 ))}
               </ul>
 
-              <Link
-                to="/contact" className="deploy-plan-btn"> Choose This Plan →
-              </Link>
+              <Link to="/contact " className="deploy-plan-btn"> Choose This Plan → </Link>
 
             </div>
           ))}
